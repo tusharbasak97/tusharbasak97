@@ -1,6 +1,6 @@
 <!-- Epic Cybersecurity Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=gradient&customColorList=12&text=TUSHAR%20BASAK&fontColor=fff&fontSize=35&animation=fadeIn&fontAlignY=35&desc=Network%20Engineer%20|%20CyberSecurity%20Analyst&descAlignY=55&descSize=15" alt="Header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=gradient&customColorList=12&text=TUSHAR%20BASAK&fontColor=fff&fontSize=35&animation=fadeIn&fontAlignY=35&desc=Cybersecurity%20Analyst%20|%20Web%20Developer&descAlignY=55&descSize=15" alt="Header"/>
 
 </div>
 <div align="center">
@@ -11,24 +11,43 @@
 
 ---
 
-### Hi there, I'm [Tushar Basak](https://bit.ly/m/DataBasak) <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px">
+### Hi there, I'm [Tushar Basak](https://tusharbasak97.github.io/link-in-bio-website-dark/) <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px">
 
-#### Preparing for a career in cybersecurity.
+#### Cybersecurity Analyst & Web Developer
 
-[![Website](https://custom-icon-badges.demolab.com/website?label=My%20Portfolio%20Website&style=for-the-badge&url=https%3A%2F%2Fcodestackr.com)](https://bit.ly/tushweb) [![](https://visitcount.itsvg.in/api?id=tusharbasak97&icon=5&color=5)](https://visitcount.itsvg.in)
+[![Website](https://custom-icon-badges.demolab.com/website?label=My%20Portfolio%20Website&style=for-the-badge)](https://tusharbasak.vercel.app/) [![Link in Bio](https://img.shields.io/badge/Link%20in%20Bio-090b10?style=for-the-badge&logo=linktree&logoColor=white)](https://tusharbasak97.github.io/link-in-bio-website-dark/) [![](https://visitcount.itsvg.in/api?id=tusharbasak97&icon=5&color=5)](https://visitcount.itsvg.in)
 
 # 💫 About Me:
 
 [<img src="https://custom-icon-badges.demolab.com/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/tusharbasak97/)
-[<img src="https://custom-icon-badges.demolab.com/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" />](https://medium.com/@tusharbasak97)
+[<img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" />](https://tryhackme.com/p/tusharbasak97)
+[<img src="https://custom-icon-badges.demolab.com/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" />](https://medium.com/@tusharbasak97/)
 [<img src="https://custom-icon-badges.demolab.com/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" />](https://www.leetcode.com/tusharbasak97)
+[<img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />](https://wa.link/pwvy3u)
+[<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />](mailto:tusharbasak97@gmail.com)
 
-- 🔭 I’m currently preparing for **Cyber Security Analyst.**
-- 🛠️ I building my experties in: `CCNA` `Security+` `Networking` `VAPT` `Shell/Bash`
-- 👯 I’m looking to collaborate on open-source cybersecurity tools and CTF (Capture the Flag) challenges.
-- 🤝 I’m looking for help with My Portfolio Website.
+- 🌐 **Portfolio:** [tusharbasak.vercel.app](https://tusharbasak.vercel.app/) ([bit.ly/tusharwebsite](https://bit.ly/tusharwebsite))
+- 🔗 **Link in Bio:** [tusharbasak97.github.io/link-in-bio-website-dark](https://tusharbasak97.github.io/link-in-bio-website-dark/)
+- 🛡️ **Cybersecurity & Web Development:** SOC operations, penetration testing, vulnerability assessment, network hardening, and full-stack Next.js / TypeScript / Python applications.
+- 📄 **Resume (CV):** [Download CV](https://tusharbasak.vercel.app/assets/resume.pdf) ([bit.ly/basakcv](https://bit.ly/basakcv))
+- 🏆 **Tata Strive | SAP India Certificate:** [Verify Credential](https://tusharbasak.vercel.app/assets/Strive.pdf) ([bit.ly/4fPXOYz](https://bit.ly/4fPXOYz))
 - ⚡ Fun fact - The first computer virus, "Creeper," was created as a harmless experiment in the 1970s—and it inspired the invention of the first antivirus!
-- 📄 Know about my experiences: [Download CV](https://bit.ly/basakresume)
+
+# 🚀 Featured Projects:
+
+| Project | Category | Live Demo | Repository |
+| :--- | :--- | :--- | :--- |
+| **Portfolio Website** | Next.js 16 / Portfolio | [tusharbasak.vercel.app](https://tusharbasak.vercel.app/) | [tusharbasak97/website](https://github.com/tusharbasak97/website) |
+| **Link-in-Bio Hub** | Next.js 16 / Three.js | [link-in-bio-website-dark](https://tusharbasak97.github.io/link-in-bio-website-dark/) | [tusharbasak97/link-in-bio-website-dark](https://github.com/tusharbasak97/link-in-bio-website-dark) |
+| **PassG v2** | Security Tool / PWA | [pass-g-kohl.vercel.app](https://pass-g-kohl.vercel.app) | [tusharbasak97/passG](https://github.com/tusharbasak97/passG) |
+| **AuraStream** | Web Audio / Focus PWA | [aurastream-cyan.vercel.app](https://aurastream-cyan.vercel.app/) | [tusharbasak97/AuraStream](https://github.com/tusharbasak97/AuraStream) |
+| **TodoPomo** | Productivity PWA | [tusharbasak97.github.io/todopomo](https://tusharbasak97.github.io/todopomo/) | [tusharbasak97/todopomo](https://github.com/tusharbasak97/todopomo) |
+| **BVDB** | Vedic E-Commerce | [bvdb.vercel.app](https://bvdb.vercel.app/) | [tusharbasak97/bvdb](https://github.com/tusharbasak97/bvdb) |
+| **The Vayu Project** | D2C E-Commerce | [vayu-azure.vercel.app](https://vayu-azure.vercel.app/) | [tusharbasak97/vayu](https://github.com/tusharbasak97/vayu) |
+| **Sapna Trading** | B2B Platform | [st-plum.vercel.app](https://st-plum.vercel.app/) | — |
+| **Tic-Tac-Toe** | Minimax Web Game | [tusharbasak97.github.io/tic-tac-toe](https://tusharbasak97.github.io/tic-tac-toe/) | [tusharbasak97/tic-tac-toe](https://github.com/tusharbasak97/tic-tac-toe) |
+| **Elyvix // Genesis** | Cloud & Cyber Platform | [elyvix.in](https://elyvix.in) | [tusharbasak97/elyvix](https://github.com/tusharbasak97/elyvix) |
+| **NewYear** | Interactive Canvas App | — | [tusharbasak97/NewYear](https://github.com/tusharbasak97/NewYear) |
 
 ###
 
@@ -90,6 +109,10 @@
 ## 🌐 Web Development & APIs
 <div align="center">
 
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
 ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
