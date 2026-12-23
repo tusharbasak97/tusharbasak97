@@ -44,10 +44,10 @@
 | **TodoPomo** | Productivity PWA | [tusharbasak97.github.io/todopomo](https://tusharbasak97.github.io/todopomo/) | [tusharbasak97/todopomo](https://github.com/tusharbasak97/todopomo) |
 | **BVDB** | Vedic E-Commerce | [bvdb.vercel.app](https://bvdb.vercel.app/) | [tusharbasak97/bvdb](https://github.com/tusharbasak97/bvdb) |
 | **The Vayu Project** | D2C E-Commerce | [vayu-azure.vercel.app](https://vayu-azure.vercel.app/) | [tusharbasak97/vayu](https://github.com/tusharbasak97/vayu) |
-| **Sapna Trading** | B2B Platform | [st-plum.vercel.app](https://st-plum.vercel.app/) | — |
+| **Sapna Trading** | B2B Platform | [st-plum.vercel.app](https://st-plum.vercel.app/) | [tusharbasak97/st](https://github.com/tusharbasak97/st) |
 | **Tic-Tac-Toe** | Minimax Web Game | [tusharbasak97.github.io/tic-tac-toe](https://tusharbasak97.github.io/tic-tac-toe/) | [tusharbasak97/tic-tac-toe](https://github.com/tusharbasak97/tic-tac-toe) |
 | **Elyvix // Genesis** | Cloud & Cyber Platform | [elyvix.in](https://elyvix.in) | [tusharbasak97/elyvix](https://github.com/tusharbasak97/elyvix) |
-| **NewYear** | Interactive Canvas App | — | [tusharbasak97/NewYear](https://github.com/tusharbasak97/NewYear) |
+| **NewYear** | Interactive Canvas App | [new-year-delta-eight.vercel.app](https://new-year-delta-eight.vercel.app/) | [tusharbasak97/NewYear](https://github.com/tusharbasak97/NewYear) |
 
 ###
 
